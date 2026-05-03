@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "131514482019",
+    "project_id": "finwise-campanion",
+    "storage_bucket": "finwise-campanion.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:131514482019:android:090b052f34707f48dbe756",
+        "android_client_info": {
+          "package_name": "com.example.demoapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDBfBcF8IWwZJuTvP1HeduKzoHvCJKTCOA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
